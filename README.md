@@ -1,3 +1,27 @@
+# M0375B7A3-jellyfin
+## Parte teorica
+### Que es Jellyfin?
+Jellyfin es un servidor multimedia de código abierto que permite organizar, gestionar y reproducir contenido como películas, series, música o fotos desde distintos dispositivos dentro de una red.
+
+Su principal ventaja es que es completamente gratuito y no depende de servicios externos, por lo que el usuario tiene el control total de sus datos y de su contenido multimedia.
+
+Jellyfin funciona como un “Netflix personal”, ya que permite crear bibliotecas, añadir contenido propio y acceder a él desde el navegador, el móvil o incluso una Smart TV.
+
+Además, es compatible con múltiples formatos de vídeo y audio y permite la transcodificación, lo que hace posible reproducir contenido en distintos dispositivos sin problemas de compatibilidad.
+
+### Comparativa Jellyfin vs Plex
+Jellyfin y Plex son dos servidores multimedia muy similares, pero con algunas diferencias importantes.
+
+Por un lado, Jellyfin es completamente gratuito y de código abierto, lo que significa que no tiene funciones de pago ni limitaciones ocultas. En cambio, Plex funciona con un modelo freemium, donde algunas funciones avanzadas requieren una suscripción de pago.
+
+Otra diferencia importante es la privacidad. Jellyfin no depende de servidores externos, mientras que Plex sí utiliza servicios en la nube, lo que implica que parte de la información pasa por sus servidores.
+
+En cuanto a facilidad de uso, Plex suele ser más sencillo de configurar al principio, ya que está más orientado a usuarios sin experiencia. Sin embargo, Jellyfin ofrece mayor control y personalización, aunque puede requerir más configuración inicial.
+
+En resumen, Jellyfin es mejor opción si se busca control total y software libre, mientras que Plex puede ser más cómodo para usuarios que quieren algo rápido y fácil de usar.
+
+## Parte practica 
+
 Primero preparé la máquina virtual con Ubuntu en VirtualBox e instalé Docker para poder trabajar con Jellyfin dentro de un contenedor. Cuando terminó la instalación, hice una comprobación para asegurarme de que Docker estaba funcionando correctamente.
 
 <img src="https://github.com/user-attachments/assets/201e4309-73cd-44ef-b47f-e827725c3d0d" />
@@ -56,3 +80,42 @@ Una vez corregido ese problema y conectados ambos dispositivos a la misma red Wi
 
 Finalmente comprobé que desde el móvil también se mostraba la biblioteca de música y el archivo añadido, confirmando que Jellyfin funcionaba correctamente tanto desde el navegador como desde otros dispositivos.
 
+### Errores y soluciones
+Problemas encontrados
+
+Durante la práctica me encontré con varios problemas que tuve que ir solucionando:
+
+Error al acceder desde el móvil
+Al intentar conectarme desde el móvil no podía acceder al servidor.
+✔️ Solución: conectar el móvil y la máquina virtual a la misma red WiFi.
+
+Problemas con el usuario y contraseña
+No recordaba el usuario creado en Jellyfin y no podía iniciar sesión.
+✔️ Solución: volver a configurar correctamente el usuario o reiniciar el contenedor.
+
+La biblioteca aparecía vacía
+Jellyfin no mostraba ningún archivo aunque la biblioteca estaba creada.
+✔️ Solución: copiar archivos dentro de la carpeta ~/jellyfin/media para que el servidor los detecte.
+
+No funcionaba arrastrar archivos
+No podía mover archivos fácilmente desde el explorador.
+✔️ Solución: usar comandos en terminal como cp o mv.
+
+### Conclusiones
+En esta práctica he aprendido a instalar y configurar un servidor multimedia usando Docker, así como a trabajar con contenedores de forma práctica.
+
+También he entendido cómo funciona Jellyfin y cómo se pueden crear bibliotecas multimedia y acceder a ellas desde distintos dispositivos.
+
+Uno de los puntos más importantes ha sido comprobar que la red influye directamente en el acceso al servicio, especialmente al conectarse desde el móvil.
+
+En general, la práctica me ha servido para entender mejor el uso de Docker en entornos reales y cómo montar servicios útiles dentro de una red local.
+
+### Webgrafía
+
+- https://jellyfin.org/docs/
+
+- [https://punkymo.gitbook.io/miwiki](https://punkymo.gitbook.io/miwiki)
+
+- https://hub.docker.com/r/jellyfin/jellyfin
+
+- https://www.plex.tv/
