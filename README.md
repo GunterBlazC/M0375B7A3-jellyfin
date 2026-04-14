@@ -44,15 +44,15 @@ Después inicié sesión en Jellyfin y accedí al panel principal, donde ya se p
 
 A continuación comprobé que el archivo de audio se reproducía correctamente desde la interfaz web, confirmando que todo funcionaba bien en el servidor.
 
-<img src="https://github.com/user-attachments/assets/a35e23f2-78e9-4520-a3b2-d10273f37936" />
+<img src="https://github.com/user-attachments/assets/a35e23f2-78e9-4520-a3b2-d10273f37936" width="300" />
 
 Después instalé la aplicación de Jellyfin en el móvil e intenté conectarme al servidor usando la IP de la máquina virtual y el puerto 8096. En el primer intento me dio error porque el móvil no estaba en la misma red.
 
-<img src="https://github.com/user-attachments/assets/acb832ab-e513-4d85-be20-f21c43caac0b" />
+<img src="https://github.com/user-attachments/assets/acb832ab-e513-4d85-be20-f21c43caac0b" width="300" />
 
 Una vez corregido ese problema y conectados ambos dispositivos a la misma red WiFi, la aplicación ya pudo encontrar el servidor y permitir el inicio de sesión.
 
-<img src="https://github.com/user-attachments/assets/4531cc75-d0ce-45da-bec4-da0ce4b7bb26" />
+<img src="https://github.com/user-attachments/assets/4531cc75-d0ce-45da-bec4-da0ce4b7bb26" width="300" />
 
 Finalmente comprobé que desde el móvil también se mostraba la biblioteca de música y el archivo añadido, confirmando que Jellyfin funcionaba correctamente tanto desde el navegador como desde otros dispositivos.
 
